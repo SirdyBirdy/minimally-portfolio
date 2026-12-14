@@ -1,0 +1,5 @@
+:root{--bg:#f6f8fb;--fg:#0a1a2f;--ac:#2457ff;--onac:#fff;--card:#fff;--line:#d5dce8;--hf:'Space Grotesk';--bf:'Public Sans';--r:6px}
+.nav{background:#fff}.hero>div{padding-bottom:88px}h1{max-width:16ch;font-weight:700;letter-spacing:-.03em}
+.stats{max-width:none;background:var(--ac);color:#fff}.stats>div{max-width:1100px}.stats b{color:#fff}
+.grid article{border:1px solid var(--line)}.logos span{background:#fff;border-radius:var(--r);flex:1 1 160px;text-align:center}
+blockquote{border:1px solid var(--line)}

@@ -1,0 +1,5 @@
+:root{--bg:#2b0a6b;--fg:#fff3b0;--ac:#ff5a5f;--onac:#fff;--card:#3d1494;--line:#5a30b8;--hf:'Syne';--bf:'DM Sans';--r:22px}
+h1,h2{font-weight:800;letter-spacing:-.02em}h1{max-width:10ch;font-size:clamp(52px,13vw,132px)}.btn{border-radius:999px}
+.grid article:nth-child(odd){transform:rotate(-1.2deg)}.grid article:nth-child(even){transform:rotate(1.2deg);margin-top:12px}
+.gal img{border-radius:var(--r)}.logos span{border-radius:999px;border-color:var(--ac)}.stats b{font-size:56px}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:up .9s both}@keyframes up{from{opacity:0;transform:translateY(24px)}}}
